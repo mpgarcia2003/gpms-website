@@ -62817,7 +62817,7 @@ A: StockPoint time-stamped GPS-tagged photos plus inspections and documented cor
       },
       {
         "type": "heading",
-        "text": "Frequently asked questions about in Corona, Queens"
+        "text": "Frequently asked questions about commercial cleaning in Corona, Queens"
       },
       {
         "type": "paragraph",
@@ -62950,7 +62950,7 @@ A: StockPoint time-stamped GPS-tagged photos plus inspections and documented cor
       },
       {
         "type": "heading",
-        "text": "Frequently asked questions about Services in St. George, Staten Island"
+        "text": "Frequently asked questions about commercial cleaning in St. George, Staten Island"
       },
       {
         "type": "paragraph",
@@ -63083,7 +63083,7 @@ A: StockPoint time-stamped GPS-tagged photos plus inspections and documented cor
       },
       {
         "type": "heading",
-        "text": "Frequently asked questions about in Tottenville, Staten Island"
+        "text": "Frequently asked questions about commercial cleaning in Tottenville, Staten Island"
       },
       {
         "type": "paragraph",
@@ -63216,7 +63216,7 @@ A: StockPoint time-stamped GPS-tagged photos plus inspections and documented cor
       },
       {
         "type": "heading",
-        "text": "Frequently asked questions about Services in Flatbush and Midwood, Brooklyn"
+        "text": "Frequently asked questions about commercial cleaning in Flatbush and Midwood, Brooklyn"
       },
       {
         "type": "paragraph",
@@ -63349,7 +63349,7 @@ A: StockPoint time-stamped GPS-tagged photos plus inspections and documented cor
       },
       {
         "type": "heading",
-        "text": "Frequently asked questions about in Harlem and Hamilton Heights"
+        "text": "Frequently asked questions about commercial cleaning in Harlem and Hamilton Heights"
       },
       {
         "type": "paragraph",
