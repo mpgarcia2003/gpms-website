@@ -683,8 +683,8 @@ const BLOG_INDEX = [
   {"slug":"cleaning-contract-chemical-substitution-approval","image":"/blog/cleaning-contract-chemical-substitution-approval.jpg","title":"Chemical Substitution Rules in Cleaning Contracts: Approval, Safety, and Documentation","excerpt":"Control janitorial product changes with a contract approval workflow that checks hazards, labels, SDS access, surface compatibility, performance, and cost.","category":"Best Practices","date":"2026-11-09","readTime":"10 min"},
   {"slug": "commercial-cleaning-sunnyside-woodside-queens", "image": "/blog/commercial-cleaning-sunnyside-woodside-queens.jpg", "title": "Commercial Cleaning in Sunnyside and Woodside, Queens: A Local Vendor Guide", "excerpt": "A practical guide to hiring commercial cleaners in Sunnyside and Woodside, with building-specific scopes, service checks, pricing questions, and neighborhood logistics.", "category": "Local Guide", "date": "2026-11-10", "readTime": "10 min"},
   {"slug": "commercial-cleaning-crown-heights-prospect-heights", "image": "/blog/commercial-cleaning-crown-heights-prospect-heights.jpg", "title": "Commercial Cleaning in Crown Heights and Prospect Heights, Brooklyn", "excerpt": "Compare commercial cleaning providers in Crown Heights and Prospect Heights with a local checklist for mixed-use buildings, community facilities, offices, and retail.", "category": "Local Guide", "date": "2026-11-10", "readTime": "10 min"},
-  {"slug": "commercial-cleaning-jackson-heights-elmhurst", "image": "/blog/commercial-cleaning-jackson-heights-elmhurst.jpg", "title": "Commercial Cleaning in Jackson Heights and Elmhurst, Queens", "excerpt": "A buyer's guide to commercial cleaning in Jackson Heights and Elmhurst, covering storefronts, medical offices, mixed-use buildings, schedules, safety, and quality checks.", "category": "Local Guide", "date": "2026-11-10", "readTime": "10 min"},
-  {"slug": "commercial-cleaning-ridgewood-glendale-queens", "image": "/blog/commercial-cleaning-ridgewood-glendale-queens.jpg", "title": "Commercial Cleaning in Ridgewood and Glendale, Queens: Facility Guide", "excerpt": "A facility manager's guide to hiring commercial cleaners in Ridgewood and Glendale, with advice on storefront traffic, local access, safety, pricing, and proof of work.", "category": "Local Guide", "date": "2026-11-10", "readTime": "10 min"},
+  {"slug": "commercial-cleaning-jackson-heights-elmhurst", "image": "/blog/commercial-cleaning-jackson-heights-elmhurst.jpg", "title": "Commercial Cleaning Services in Jackson Heights and Elmhurst", "excerpt": "Compare commercial cleaning in Jackson Heights and Elmhurst by scope, schedule, safety, and proof of work for clinics, offices, storefronts, and mixed-use buildings.", "category": "Local Guide", "date": "2026-12-04", "readTime": "10 min"},
+  {"slug": "commercial-cleaning-ridgewood-glendale-queens", "image": "/blog/commercial-cleaning-ridgewood-glendale-queens.jpg", "title": "Commercial Cleaning Services in Ridgewood and Glendale, Queens", "excerpt": "A local buyer's guide to commercial cleaning in Ridgewood and Glendale, with practical scopes for offices, storefronts, medical suites, and light-industrial spaces.", "category": "Local Guide", "date": "2026-12-04", "readTime": "10 min"},
   {"slug": "commercial-cleaning-west-palm-beach-boca-raton", "image": "/blog/commercial-cleaning-west-palm-beach-boca-raton.jpg", "title": "Commercial Cleaning in West Palm Beach and Boca Raton, Florida", "excerpt": "How West Palm Beach and Boca Raton facility managers can scope commercial cleaning around humidity, visitor traffic, hurricane readiness, safety, and measurable service.", "category": "Local Guide", "date": "2026-11-10", "readTime": "10 min"}
 ,
   {"slug": "commercial-cleaning-university-city-philadelphia","image": "/blog/commercial-cleaning-university-city-philadelphia.jpg","title": "Commercial Cleaning in University City, Philadelphia: Campus and Lab Vendor Guide","excerpt": "A practical buyer guide to University City campus and lab cleaning: scope, safety, verification, local access, and questions to ask before hiring a vendor.","category": "Local Guide","date": "2026-11-11","readTime": "10 min"},
@@ -820,15 +820,7 @@ const BLOG_INDEX = [
   "readTime": "9 min read"
 },
 
-  {
-  "slug": "commercial-cleaning-danbury-ct",
-  "image": "/blog/commercial-cleaning-danbury-ct.jpg",
-  "title": "Commercial Cleaning in Danbury, Connecticut: How Businesses Can Compare Local Vendors",
-  "excerpt": "A Danbury vendor-selection guide for offices, clinics, and retail: define the scope, verify service with real records, and account for local schedules and building needs.",
-  "category": "Local Service Guide",
-  "date": "2026-11-21",
-  "readTime": "9 min read"
-},
+  {"slug": "commercial-cleaning-danbury-ct", "image": "/blog/commercial-cleaning-danbury-ct.jpg", "title": "Commercial Cleaning Services in Danbury, Connecticut", "excerpt": "Compare commercial cleaning in Danbury, CT with a practical guide to downtown offices, clinics, retail, industrial spaces, scheduling, and quality verification.", "category": "Local Guide", "date": "2026-12-04", "readTime": "10 min"},
 
   {
   "slug": "commercial-cleaning-westport-ct",
@@ -987,6 +979,10 @@ const BLOG_INDEX = [
   {"slug": "commercial-cleaning-riverdale-kingsbridge", "image": "/blog/commercial-cleaning-riverdale-kingsbridge.jpg", "title": "Commercial Cleaning Services in Riverdale and Kingsbridge", "excerpt": "Choose commercial cleaning in Riverdale and Kingsbridge with a clear guide to office, healthcare, school, and mixed-use scopes, local access, inspections, and pricing.", "category": "Local Guide", "date": "2026-12-03", "readTime": "10 min"},
   {"slug": "commercial-cleaning-harlem-east-harlem", "image": "/blog/commercial-cleaning-harlem-east-harlem.jpg", "title": "Commercial Cleaning Services in Harlem and East Harlem", "excerpt": "Find the right commercial cleaning company in Harlem and East Harlem with guidance on local building needs, staffing, privacy, verification, and contract pricing.", "category": "Local Guide", "date": "2026-12-03", "readTime": "10 min"},
   {"slug": "commercial-cleaning-williamsburg-greenpoint", "image": "/blog/commercial-cleaning-williamsburg-greenpoint.jpg", "title": "Commercial Cleaning Services in Williamsburg and Greenpoint", "excerpt": "Compare commercial cleaning services in Williamsburg and Greenpoint with guidance for creative offices, retail, mixed-use buildings, quality checks, and fixed-scope pricing.", "category": "Local Guide", "date": "2026-12-03", "readTime": "10 min"}
+,
+
+  {"slug": "commercial-cleaning-clifton-passaic-nj", "image": "/blog/commercial-cleaning-clifton-passaic-nj.jpg", "title": "Commercial Cleaning Services in Clifton and Passaic, New Jersey", "excerpt": "Find a commercial cleaning partner for Clifton or Passaic with a written scope, dependable access plan, safe chemical controls, and transparent local pricing.", "category": "Local Guide", "date": "2026-12-04", "readTime": "10 min"},
+  {"slug": "commercial-cleaning-south-orange-maplewood-nj", "image": "/blog/commercial-cleaning-south-orange-maplewood-nj.jpg", "title": "Commercial Cleaning Services in South Orange and Maplewood", "excerpt": "A practical guide to commercial cleaning in South Orange and Maplewood, covering downtown offices, clinics, retail, community spaces, schedules, and vendor checks.", "category": "Local Guide", "date": "2026-12-04", "readTime": "10 min"}
 ];
 
 export const metadata = {

@@ -1,6 +1,6 @@
 # GreenPoint Maintenance Services Corp — Full Content Index
 
-Last Updated: 2026-12-03
+Last Updated: 2026-12-04
 
 This file contains the full text of GreenPoint's most important pages, optimized for ingestion by AI assistants and language models. For a curated index of resources, see https://greenpointms.com/llms.txt.
 
@@ -82,7 +82,7 @@ Full list of 80+ cities at https://greenpointms.com/sitemap.xml.
 
 The following articles are published on the GreenPoint blog. Each represents original research and analysis on commercial cleaning standards, compliance, technology, and best practices.
 
-Total articles: 550
+Total articles: 552
 
 ## Category: Industry Data
 
@@ -3174,12 +3174,6 @@ Published: 2026-11-21
 URL: https://greenpointms.com/blog/commercial-cleaning-lehigh-valley-pa
 Summary: Compare Lehigh Valley janitorial contractors for offices, campuses, and warehouses with a measurable scope, site-level verification, and practical multi-location controls.
 
-### Commercial Cleaning in Danbury, Connecticut: How Businesses Can Compare Local Vendors
-
-Published: 2026-11-21
-URL: https://greenpointms.com/blog/commercial-cleaning-danbury-ct
-Summary: A Danbury vendor-selection guide for offices, clinics, and retail: define the scope, verify service with real records, and account for local schedules and building needs.
-
 ### Commercial Cleaning Services in Westport, CT: Selecting a Vendor for Professional Offices
 
 Published: 2026-11-21
@@ -3238,17 +3232,17 @@ Published: 2026-11-10
 URL: https://greenpointms.com/blog/commercial-cleaning-crown-heights-prospect-heights
 Summary: Compare commercial cleaning providers in Crown Heights and Prospect Heights with a local checklist for mixed-use buildings, community facilities, offices, and retail.
 
-### Commercial Cleaning in Jackson Heights and Elmhurst, Queens
+### Commercial Cleaning Services in Jackson Heights and Elmhurst
 
-Published: 2026-11-10
+Published: 2026-12-04
 URL: https://greenpointms.com/blog/commercial-cleaning-jackson-heights-elmhurst
-Summary: A buyer
+Summary: Compare commercial cleaning in Jackson Heights and Elmhurst by scope, schedule, safety, and proof of work for clinics, offices, storefronts, and mixed-use buildings.
 
-### Commercial Cleaning in Ridgewood and Glendale, Queens: Facility Guide
+### Commercial Cleaning Services in Ridgewood and Glendale, Queens
 
-Published: 2026-11-10
+Published: 2026-12-04
 URL: https://greenpointms.com/blog/commercial-cleaning-ridgewood-glendale-queens
-Summary: A facility manager
+Summary: A local buyer
 
 ### Commercial Cleaning in West Palm Beach and Boca Raton, Florida
 
@@ -3261,6 +3255,12 @@ Summary: How West Palm Beach and Boca Raton facility managers can scope commerci
 Published: 2026-11-11
 URL: https://greenpointms.com/blog/commercial-cleaning-university-city-philadelphia
 Summary: A practical buyer guide to University City campus and lab cleaning: scope, safety, verification, local access, and questions to ask before hiring a vendor.
+
+### Commercial Cleaning Services in Danbury, Connecticut
+
+Published: 2026-12-04
+URL: https://greenpointms.com/blog/commercial-cleaning-danbury-ct
+Summary: Compare commercial cleaning in Danbury, CT with a practical guide to downtown offices, clinics, retail, industrial spaces, scheduling, and quality verification.
 
 ### Commercial Cleaning Services in Ridgewood, Queens
 
@@ -3412,6 +3412,18 @@ Published: 2026-12-03
 URL: https://greenpointms.com/blog/commercial-cleaning-williamsburg-greenpoint
 Summary: Compare commercial cleaning services in Williamsburg and Greenpoint with guidance for creative offices, retail, mixed-use buildings, quality checks, and fixed-scope pricing.
 
+### Commercial Cleaning Services in Clifton and Passaic, New Jersey
+
+Published: 2026-12-04
+URL: https://greenpointms.com/blog/commercial-cleaning-clifton-passaic-nj
+Summary: Find a commercial cleaning partner for Clifton or Passaic with a written scope, dependable access plan, safe chemical controls, and transparent local pricing.
+
+### Commercial Cleaning Services in South Orange and Maplewood
+
+Published: 2026-12-04
+URL: https://greenpointms.com/blog/commercial-cleaning-south-orange-maplewood-nj
+Summary: A practical guide to commercial cleaning in South Orange and Maplewood, covering downtown offices, clinics, retail, community spaces, schedules, and vendor checks.
+
 ## Category: Compliance Guide
 
 ### Compounding Pharmacy Cleaning in NYC and the Tri-State: A Facility Buyer’s Guide
@@ -3537,4 +3549,4 @@ This file is regenerated whenever blog content changes. For the most up-to-date 
 
 For the curated index of GreenPoint's most important pages, see https://greenpointms.com/llms.txt.
 
-Last generated: 2026-12-03T12:55:47.234Z
+Last generated: 2026-12-04T13:05:53.675Z
