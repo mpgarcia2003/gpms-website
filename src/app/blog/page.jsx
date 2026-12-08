@@ -998,7 +998,37 @@ const BLOG_INDEX = [
   {"slug": "commercial-cleaning-college-point-queens", "image": "/blog/commercial-cleaning-college-point-queens.jpg", "title": "Commercial Cleaning Services in College Point, Queens", "excerpt": "A practical College Point, Queens guide to commercial cleaning scopes, loading access, schedules, safety, and documented janitorial service for local businesses.", "category": "Local Guide", "date": "2026-12-07", "readTime": "10 min"},
   {"slug": "commercial-cleaning-fresh-meadows-queens", "image": "/blog/commercial-cleaning-fresh-meadows-queens.jpg", "title": "Commercial Cleaning Services in Fresh Meadows, Queens", "excerpt": "Find a Fresh Meadows commercial cleaning plan for offices, clinics, retail, and community facilities with clear task frequencies, safety controls, and proof of service.", "category": "Local Guide", "date": "2026-12-07", "readTime": "10 min"},
   {"slug": "commercial-cleaning-howard-beach-queens", "image": "/blog/commercial-cleaning-howard-beach-queens.jpg", "title": "Commercial Cleaning Services in Howard Beach, Queens", "excerpt": "Plan commercial cleaning in Howard Beach around Cross Bay Boulevard traffic, waterfront conditions, business hours, waste rules, and verifiable janitorial service.", "category": "Local Guide", "date": "2026-12-07", "readTime": "10 min"},
-  {"slug": "commercial-cleaning-ozone-park-queens", "image": "/blog/commercial-cleaning-ozone-park-queens.jpg", "title": "Commercial Cleaning Services in Ozone Park, Queens", "excerpt": "Compare Ozone Park commercial cleaning companies by service scope, transit and storefront access, waste responsibilities, safety practices, and verifiable results.", "category": "Local Guide", "date": "2026-12-07", "readTime": "10 min"}];
+  {"slug": "commercial-cleaning-ozone-park-queens", "image": "/blog/commercial-cleaning-ozone-park-queens.jpg", "title": "Commercial Cleaning Services in Ozone Park, Queens", "excerpt": "Compare Ozone Park commercial cleaning companies by service scope, transit and storefront access, waste responsibilities, safety practices, and verifiable results.", "category": "Local Guide", "date": "2026-12-07", "readTime": "10 min"},
+  {
+  "slug": "commercial-cleaning-boerum-hill-brooklyn",
+  "image": "/blog/commercial-cleaning-boerum-hill-brooklyn.jpg",
+  "title": "Commercial Cleaning Services in Boerum Hill, Brooklyn",
+  "excerpt": "Compare commercial cleaning services in Boerum Hill, Brooklyn with a practical guide to scopes, schedules, local access, safety, and documented janitorial quality.",
+  "category": "Local Guide",
+  "date": "2026-12-08",
+  "readTime": "10 min"
+}
+,
+  {
+  "slug": "commercial-cleaning-gowanus-brooklyn",
+  "image": "/blog/commercial-cleaning-gowanus-brooklyn.jpg",
+  "title": "Commercial Cleaning Services in Gowanus, Brooklyn",
+  "excerpt": "Choose commercial cleaning services in Gowanus, Brooklyn with a facility-specific plan for mixed-use buildings, studios, offices, access, safety, and measurable QA.",
+  "category": "Local Guide",
+  "date": "2026-12-08",
+  "readTime": "10 min"
+}
+,
+  {
+  "slug": "commercial-cleaning-windsor-terrace-brooklyn",
+  "image": "/blog/commercial-cleaning-windsor-terrace-brooklyn.jpg",
+  "title": "Commercial Cleaning Services in Windsor Terrace, Brooklyn",
+  "excerpt": "Find commercial cleaning services in Windsor Terrace, Brooklyn with guidance on building scopes, neighborhood access, schedules, safety, and proof-based quality reviews.",
+  "category": "Local Guide",
+  "date": "2026-12-08",
+  "readTime": "10 min"
+}
+];
 
 export const metadata = {
   title: 'Blog',
