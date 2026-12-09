@@ -1028,6 +1028,10 @@ const BLOG_INDEX = [
   "date": "2026-12-08",
   "readTime": "10 min"
 }
+,
+  {"slug": "commercial-cleaning-marine-park-brooklyn", "image": "/blog/commercial-cleaning-marine-park-brooklyn.jpg", "title": "Commercial Cleaning Services in Marine Park, Brooklyn", "excerpt": "Compare commercial cleaning services in Marine Park, Brooklyn with a practical guide to scopes, schedules, waste rules, quality checks, and fixed-price vendor quotes.", "category": "Local Guide", "date": "2026-12-09", "readTime": "9 min"},
+  {"slug": "commercial-cleaning-dyker-heights-brooklyn", "image": "/blog/commercial-cleaning-dyker-heights-brooklyn.jpg", "title": "Commercial Cleaning Services in Dyker Heights, Brooklyn", "excerpt": "Find commercial cleaning services in Dyker Heights, Brooklyn with a buyer’s guide to office scopes, neighborhood access, DSNY recycling, fixed pricing, and proof of work.", "category": "Local Guide", "date": "2026-12-09", "readTime": "9 min"},
+  {"slug": "commercial-cleaning-morris-park-bronx", "image": "/blog/commercial-cleaning-morris-park-bronx.jpg", "title": "Commercial Cleaning Services in Morris Park, Bronx", "excerpt": "Choose commercial cleaning services in Morris Park, Bronx with a practical guide to medical-suite and office scopes, local access, waste rules, and documented results.", "category": "Local Guide", "date": "2026-12-09", "readTime": "9 min"}
 ];
 
 export const metadata = {
