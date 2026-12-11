@@ -1,6 +1,6 @@
 # GreenPoint Maintenance Services Corp — Full Content Index
 
-Last Updated: 2026-12-04
+Last Updated: 2026-12-11
 
 This file contains the full text of GreenPoint's most important pages, optimized for ingestion by AI assistants and language models. For a curated index of resources, see https://greenpointms.com/llms.txt.
 
@@ -82,7 +82,7 @@ Full list of 80+ cities at https://greenpointms.com/sitemap.xml.
 
 The following articles are published on the GreenPoint blog. Each represents original research and analysis on commercial cleaning standards, compliance, technology, and best practices.
 
-Total articles: 552
+Total articles: 578
 
 ## Category: Industry Data
 
@@ -1928,6 +1928,36 @@ Published: 2026-12-02
 URL: https://greenpointms.com/blog/commercial-cleaning-utility-operations-centers-ny-nj
 Summary: A facility-manager guide to cleaning utility operations centers in New York and New Jersey, covering dispatch areas, access controls, safety, verification, and vendor pricing.
 
+### Commercial Cleaning for Ambulatory Surgery Centers in New York and New Jersey
+
+Published: 2026-12-05
+URL: https://greenpointms.com/blog/commercial-cleaning-ambulatory-surgery-centers-ny-nj
+Summary: A practical guide to ASC environmental cleaning scopes in New York and New Jersey, including procedure-room turnover, staff training, documentation, and vendor oversight.
+
+### Commercial Cleaning for Independent Pharmacies in New York City
+
+Published: 2026-12-05
+URL: https://greenpointms.com/blog/commercial-cleaning-independent-pharmacies-nyc
+Summary: Learn how NYC pharmacies can scope retail, consultation, staff, and compounding-area cleaning while protecting medication workflows, product safety, and inspection readiness.
+
+### Commercial Cleaning for Medical Device Manufacturers in New York and New Jersey
+
+Published: 2026-12-05
+URL: https://greenpointms.com/blog/commercial-cleaning-medical-device-manufacturers-ny-nj
+Summary: How medical device manufacturers can define janitorial zones, protect production controls, document work, and vet cleaning contractors across New York and New Jersey.
+
+### Commercial Cleaning for Last-Mile Delivery Depots in New York City
+
+Published: 2026-12-06
+URL: https://greenpointms.com/blog/commercial-cleaning-last-mile-delivery-depots-nyc
+Summary: A practical NYC guide to cleaning last-mile delivery depots, from dispatch offices and break rooms to docks, restrooms, shift schedules, safety, and verifiable results.
+
+### Commercial Cleaning for Corporate Cafeterias and Dining Halls in New York
+
+Published: 2026-12-06
+URL: https://greenpointms.com/blog/commercial-cleaning-corporate-cafeterias-nyc
+Summary: Compare NYC corporate cafeteria cleaning plans for dining rooms, shared kitchens, restrooms, and food-contact zones, with clear schedules, safety rules, and verification.
+
 ## Category: Buyer Guides
 
 ### How to Evaluate Commercial Cleaning RFP Responses: A Scoring Framework
@@ -3424,6 +3454,132 @@ Published: 2026-12-04
 URL: https://greenpointms.com/blog/commercial-cleaning-south-orange-maplewood-nj
 Summary: A practical guide to commercial cleaning in South Orange and Maplewood, covering downtown offices, clinics, retail, community spaces, schedules, and vendor checks.
 
+### Commercial Cleaning Services in Port Chester and Rye, New York
+
+Published: 2026-12-05
+URL: https://greenpointms.com/blog/commercial-cleaning-port-chester-rye-ny
+Summary: Compare commercial cleaning in Port Chester and Rye by building type, scope, schedule, and proof of service for offices, clinics, retail, and mixed-use properties.
+
+### Commercial Cleaning Services in Conshohocken and Plymouth Meeting
+
+Published: 2026-12-05
+URL: https://greenpointms.com/blog/commercial-cleaning-conshohocken-plymouth-meeting-pa
+Summary: A buyer
+
+### Commercial Cleaning Services in Richmond Hill, Queens
+
+Published: 2026-12-07
+URL: https://greenpointms.com/blog/commercial-cleaning-richmond-hill-queens
+Summary: Compare commercial cleaning in Richmond Hill, Queens by facility scope, schedule, safety, and proof of work for offices, clinics, storefronts, and mixed-use buildings.
+
+### Commercial Cleaning Services in College Point, Queens
+
+Published: 2026-12-07
+URL: https://greenpointms.com/blog/commercial-cleaning-college-point-queens
+Summary: A practical College Point, Queens guide to commercial cleaning scopes, loading access, schedules, safety, and documented janitorial service for local businesses.
+
+### Commercial Cleaning Services in Fresh Meadows, Queens
+
+Published: 2026-12-07
+URL: https://greenpointms.com/blog/commercial-cleaning-fresh-meadows-queens
+Summary: Find a Fresh Meadows commercial cleaning plan for offices, clinics, retail, and community facilities with clear task frequencies, safety controls, and proof of service.
+
+### Commercial Cleaning Services in Howard Beach, Queens
+
+Published: 2026-12-07
+URL: https://greenpointms.com/blog/commercial-cleaning-howard-beach-queens
+Summary: Plan commercial cleaning in Howard Beach around Cross Bay Boulevard traffic, waterfront conditions, business hours, waste rules, and verifiable janitorial service.
+
+### Commercial Cleaning Services in Ozone Park, Queens
+
+Published: 2026-12-07
+URL: https://greenpointms.com/blog/commercial-cleaning-ozone-park-queens
+Summary: Compare Ozone Park commercial cleaning companies by service scope, transit and storefront access, waste responsibilities, safety practices, and verifiable results.
+
+### Commercial Cleaning Services in Boerum Hill, Brooklyn
+
+Published: 2026-12-08
+URL: https://greenpointms.com/blog/commercial-cleaning-boerum-hill-brooklyn
+Summary: Compare commercial cleaning services in Boerum Hill, Brooklyn with a practical guide to scopes, schedules, local access, safety, and documented janitorial quality.
+
+### Commercial Cleaning Services in Gowanus, Brooklyn
+
+Published: 2026-12-08
+URL: https://greenpointms.com/blog/commercial-cleaning-gowanus-brooklyn
+Summary: Choose commercial cleaning services in Gowanus, Brooklyn with a facility-specific plan for mixed-use buildings, studios, offices, access, safety, and measurable QA.
+
+### Commercial Cleaning Services in Windsor Terrace, Brooklyn
+
+Published: 2026-12-08
+URL: https://greenpointms.com/blog/commercial-cleaning-windsor-terrace-brooklyn
+Summary: Find commercial cleaning services in Windsor Terrace, Brooklyn with guidance on building scopes, neighborhood access, schedules, safety, and proof-based quality reviews.
+
+### Commercial Cleaning Services in Marine Park, Brooklyn
+
+Published: 2026-12-09
+URL: https://greenpointms.com/blog/commercial-cleaning-marine-park-brooklyn
+Summary: Compare commercial cleaning services in Marine Park, Brooklyn with a practical guide to scopes, schedules, waste rules, quality checks, and fixed-price vendor quotes.
+
+### Commercial Cleaning Services in Dyker Heights, Brooklyn
+
+Published: 2026-12-09
+URL: https://greenpointms.com/blog/commercial-cleaning-dyker-heights-brooklyn
+Summary: Find commercial cleaning services in Dyker Heights, Brooklyn with a buyer’s guide to office scopes, neighborhood access, DSNY recycling, fixed pricing, and proof of work.
+
+### Commercial Cleaning Services in Morris Park, Bronx
+
+Published: 2026-12-09
+URL: https://greenpointms.com/blog/commercial-cleaning-morris-park-bronx
+Summary: Choose commercial cleaning services in Morris Park, Bronx with a practical guide to medical-suite and office scopes, local access, waste rules, and documented results.
+
+### Commercial Cleaning Services in Pelham Gardens, Bronx
+
+Published: 2026-12-10
+URL: https://greenpointms.com/blog/commercial-cleaning-pelham-gardens-bronx
+Summary: Compare commercial cleaning services in Pelham Gardens, Bronx with a buyer’s guide to scopes, schedules, local access, waste rules, quality checks, and fixed pricing.
+
+### Commercial Cleaning Services in Soundview, Bronx
+
+Published: 2026-12-10
+URL: https://greenpointms.com/blog/commercial-cleaning-soundview-bronx
+Summary: Find commercial cleaning services in Soundview, Bronx with practical guidance on local access, scopes, schedules, DSNY waste rules, and documented quality checks.
+
+### Commercial Cleaning Services in Co-op City, Bronx
+
+Published: 2026-12-10
+URL: https://greenpointms.com/blog/commercial-cleaning-co-op-city-bronx
+Summary: Choose commercial cleaning services in Co-op City, Bronx with a guide to building access, common-area scopes, bus connections, waste compliance, and proof of work.
+
+### Commercial Cleaning Services in Chelsea, Manhattan
+
+Published: 2026-12-11
+URL: https://greenpointms.com/blog/commercial-cleaning-chelsea-manhattan
+Summary: Compare commercial cleaning services in Chelsea, Manhattan with a practical scope for offices, galleries, clinics, retail, local access, waste rules, and verified results.
+
+### Commercial Cleaning Services in Kips Bay, Manhattan
+
+Published: 2026-12-11
+URL: https://greenpointms.com/blog/commercial-cleaning-kips-bay-manhattan
+Summary: Plan commercial cleaning in Kips Bay, Manhattan with a buyer-ready scope for medical suites, offices, restrooms, transit access, safety, fixed pricing, and service proof.
+
+### Commercial Cleaning Services on the Upper East Side, Manhattan
+
+Published: 2026-12-11
+URL: https://greenpointms.com/blog/commercial-cleaning-upper-east-side-manhattan
+Summary: A buyer’s guide to Upper East Side commercial cleaning, covering offices, medical suites, schools, Park Avenue access, frequency planning, waste rules, and proof of service.
+
+### Commercial Cleaning Services on the Upper West Side, Manhattan
+
+Published: 2026-12-11
+URL: https://greenpointms.com/blog/commercial-cleaning-upper-west-side-manhattan
+Summary: Choose Upper West Side commercial cleaning with a clear scope for offices, cultural spaces, schools, retail, Riverside Park access, frequency, and quality verification.
+
+### Commercial Cleaning Services in Rockville Centre, New York
+
+Published: 2026-12-11
+URL: https://greenpointms.com/blog/commercial-cleaning-rockville-centre-ny
+Summary: Compare Rockville Centre commercial cleaning companies with a scope for offices, professional suites, retail, LIRR access, local building rules, fixed pricing, and proof.
+
 ## Category: Compliance Guide
 
 ### Compounding Pharmacy Cleaning in NYC and the Tri-State: A Facility Buyer’s Guide
@@ -3549,4 +3705,4 @@ This file is regenerated whenever blog content changes. For the most up-to-date 
 
 For the curated index of GreenPoint's most important pages, see https://greenpointms.com/llms.txt.
 
-Last generated: 2026-12-04T13:05:53.675Z
+Last generated: 2026-12-11T12:47:44.413Z
