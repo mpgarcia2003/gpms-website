@@ -1,6 +1,6 @@
 # GreenPoint Maintenance Services Corp — Full Content Index
 
-Last Updated: 2026-12-11
+Last Updated: 2026-12-14
 
 This file contains the full text of GreenPoint's most important pages, optimized for ingestion by AI assistants and language models. For a curated index of resources, see https://greenpointms.com/llms.txt.
 
@@ -82,7 +82,7 @@ Full list of 80+ cities at https://greenpointms.com/sitemap.xml.
 
 The following articles are published on the GreenPoint blog. Each represents original research and analysis on commercial cleaning standards, compliance, technology, and best practices.
 
-Total articles: 578
+Total articles: 590
 
 ## Category: Industry Data
 
@@ -1958,6 +1958,12 @@ Published: 2026-12-06
 URL: https://greenpointms.com/blog/commercial-cleaning-corporate-cafeterias-nyc
 Summary: Compare NYC corporate cafeteria cleaning plans for dining rooms, shared kitchens, restrooms, and food-contact zones, with clear schedules, safety rules, and verification.
 
+### Commercial Cleaning for Corporate Archives and Records Storage in New York City
+
+Published: 2026-12-14
+URL: https://greenpointms.com/blog/commercial-cleaning-corporate-archives-records-storage-nyc
+Summary: Plan commercial cleaning for NYC corporate archives and records storage with access controls, preservation boundaries, dust management, safety, and documented service.
+
 ## Category: Buyer Guides
 
 ### How to Evaluate Commercial Cleaning RFP Responses: A Scoring Framework
@@ -3580,6 +3586,72 @@ Published: 2026-12-11
 URL: https://greenpointms.com/blog/commercial-cleaning-rockville-centre-ny
 Summary: Compare Rockville Centre commercial cleaning companies with a scope for offices, professional suites, retail, LIRR access, local building rules, fixed pricing, and proof.
 
+### Commercial Cleaning Services in New Canaan, Connecticut
+
+Published: 2026-12-12
+URL: https://greenpointms.com/blog/commercial-cleaning-new-canaan-ct
+Summary: A buyer’s guide to commercial cleaning in New Canaan, CT: office scopes, Metro-North logistics, safety, pricing, and GPS-photo quality proof from GreenPoint.
+
+### Commercial Cleaning Services in Trumbull, Connecticut
+
+Published: 2026-12-12
+URL: https://greenpointms.com/blog/commercial-cleaning-trumbull-ct
+Summary: Compare commercial cleaning in Trumbull, CT with a practical guide to office scopes, local business corridors, safety, fixed pricing, and verified service from GreenPoint.
+
+### Commercial Cleaning Services in Arverne, Queens
+
+Published: 2026-12-12
+URL: https://greenpointms.com/blog/commercial-cleaning-arverne-queens
+Summary: Find commercial cleaning in Arverne, Queens with a local buyer’s guide to offices, retail, transit-area logistics, NYC waste rules, safety, and verified service.
+
+### Commercial Cleaning Services in Great Neck, New York
+
+Published: 2026-12-13
+URL: https://greenpointms.com/blog/commercial-cleaning-great-neck-ny
+Summary: Compare commercial cleaning services in Great Neck, NY by scope, schedule, access, and proof. GreenPoint offers fixed-price proposals and verified service.
+
+### Commercial Cleaning Services in Cranford, New Jersey
+
+Published: 2026-12-13
+URL: https://greenpointms.com/blog/commercial-cleaning-cranford-nj
+Summary: Find commercial cleaning services in Cranford, NJ with a scope built for downtown offices, storefronts, and shared properties, plus fixed pricing and proof.
+
+### Commercial Cleaning Services in Rosedale, Queens
+
+Published: 2026-12-13
+URL: https://greenpointms.com/blog/commercial-cleaning-rosedale-queens
+Summary: Need commercial cleaning in Rosedale, Queens? Compare schedules, NYC waste coordination, site access, and documented quality before choosing a janitorial vendor.
+
+### Commercial Cleaning Services in Hollis, Queens
+
+Published: 2026-12-13
+URL: https://greenpointms.com/blog/commercial-cleaning-hollis-queens
+Summary: Compare Hollis, Queens commercial cleaning by scope, schedule, access, and quality reporting. GreenPoint provides fixed pricing and GPS-tagged service proof.
+
+### Commercial Cleaning Services in Cambria Heights, Queens
+
+Published: 2026-12-13
+URL: https://greenpointms.com/blog/commercial-cleaning-cambria-heights-queens
+Summary: Commercial cleaning in Cambria Heights should fit your traffic, access, and waste routine. See how GreenPoint scopes, prices, and verifies local service.
+
+### Commercial Cleaning Services in Whitestone, Queens
+
+Published: 2026-12-14
+URL: https://greenpointms.com/blog/commercial-cleaning-whitestone-queens
+Summary: Compare commercial cleaning services in Whitestone, Queens with a practical guide to local offices, schedules, transit access, recycling rules, pricing, and proof.
+
+### Commercial Cleaning Services in Queens Village, Queens
+
+Published: 2026-12-14
+URL: https://greenpointms.com/blog/commercial-cleaning-queens-village-queens
+Summary: Choose commercial cleaning services in Queens Village, Queens with guidance on local offices, LIRR and bus access, DSNY rules, staffing, pricing, and verification.
+
+### Commercial Cleaning Services in Bellerose, Queens
+
+Published: 2026-12-14
+URL: https://greenpointms.com/blog/commercial-cleaning-bellerose-queens
+Summary: Find commercial cleaning services in Bellerose, Queens with a buyer’s guide to offices, local jurisdiction, LIRR access, recycling, fixed pricing, and proof.
+
 ## Category: Compliance Guide
 
 ### Compounding Pharmacy Cleaning in NYC and the Tri-State: A Facility Buyer’s Guide
@@ -3705,4 +3777,4 @@ This file is regenerated whenever blog content changes. For the most up-to-date 
 
 For the curated index of GreenPoint's most important pages, see https://greenpointms.com/llms.txt.
 
-Last generated: 2026-12-11T12:47:44.413Z
+Last generated: 2026-12-14T12:45:56.651Z
