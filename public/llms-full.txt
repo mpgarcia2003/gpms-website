@@ -1,6 +1,6 @@
 # GreenPoint Maintenance Services Corp — Full Content Index
 
-Last Updated: 2026-12-14
+Last Updated: 2026-12-16
 
 This file contains the full text of GreenPoint's most important pages, optimized for ingestion by AI assistants and language models. For a curated index of resources, see https://greenpointms.com/llms.txt.
 
@@ -82,7 +82,7 @@ Full list of 80+ cities at https://greenpointms.com/sitemap.xml.
 
 The following articles are published on the GreenPoint blog. Each represents original research and analysis on commercial cleaning standards, compliance, technology, and best practices.
 
-Total articles: 590
+Total articles: 598
 
 ## Category: Industry Data
 
@@ -3652,6 +3652,54 @@ Published: 2026-12-14
 URL: https://greenpointms.com/blog/commercial-cleaning-bellerose-queens
 Summary: Find commercial cleaning services in Bellerose, Queens with a buyer’s guide to offices, local jurisdiction, LIRR access, recycling, fixed pricing, and proof.
 
+### Commercial Cleaning Services in Laurelton, Queens
+
+Published: 2026-12-15
+URL: https://greenpointms.com/blog/commercial-cleaning-laurelton-queens
+Summary: Compare Laurelton commercial cleaning for offices, clinics, schools, and retail with a practical scope, local access notes, fixed pricing, and verifiable quality checks.
+
+### Commercial Cleaning Services in Middle Village, Queens
+
+Published: 2026-12-15
+URL: https://greenpointms.com/blog/commercial-cleaning-middle-village-queens
+Summary: Compare Middle Village, Queens cleaning for offices, clinics, schools, and retail, with clear scopes, local access notes, fixed pricing, and verifiable quality checks.
+
+### Commercial Cleaning Services in Maspeth, Queens
+
+Published: 2026-12-15
+URL: https://greenpointms.com/blog/commercial-cleaning-maspeth-queens
+Summary: Commercial cleaning for Maspeth offices, warehouses, and storefronts: plan around industrial soil, Grand Avenue access, OSHA chemical safety, NYC waste rules, and documented QA.
+
+### Commercial Cleaning Services in Far Rockaway, Queens
+
+Published: 2026-12-15
+URL: https://greenpointms.com/blog/commercial-cleaning-far-rockaway-queens
+Summary: Compare Far Rockaway commercial cleaning for medical offices, retail, schools, and community spaces, with coastal care, local access, fixed pricing, and verified results.
+
+### Commercial Cleaning Services in Rockaway Park, Queens
+
+Published: 2026-12-16
+URL: https://greenpointms.com/blog/commercial-cleaning-rockaway-park-queens
+Summary: Commercial cleaning in Rockaway Park, Queens: coastal-entry routines, site-specific schedules, documented quality checks, and fixed-price vendor questions.
+
+### Commercial Cleaning Services in Belle Harbor, Queens
+
+Published: 2026-12-16
+URL: https://greenpointms.com/blog/commercial-cleaning-belle-harbor-queens
+Summary: Compare commercial cleaning in Belle Harbor, Queens, with a coastal facility plan for floor protection, seasonal traffic, compliance, and verifiable quality.
+
+### Commercial Cleaning Services in Bayswater, Queens
+
+Published: 2026-12-16
+URL: https://greenpointms.com/blog/commercial-cleaning-bayswater-queens
+Summary: Find a commercial cleaning plan for Bayswater, Queens, with practical guidance on coastal access, floor care, staff safety, documented inspections, and quotes.
+
+### Commercial Cleaning Services in Canarsie, Brooklyn
+
+Published: 2026-12-16
+URL: https://greenpointms.com/blog/commercial-cleaning-canarsie-brooklyn
+Summary: A facility manager’s guide to commercial cleaning in Canarsie, Brooklyn, covering the Brooklyn East waste-zone timeline, site schedules, safety, and proof.
+
 ## Category: Compliance Guide
 
 ### Compounding Pharmacy Cleaning in NYC and the Tri-State: A Facility Buyer’s Guide
@@ -3777,4 +3825,4 @@ This file is regenerated whenever blog content changes. For the most up-to-date 
 
 For the curated index of GreenPoint's most important pages, see https://greenpointms.com/llms.txt.
 
-Last generated: 2026-12-14T12:45:56.651Z
+Last generated: 2026-12-16T12:52:13.816Z
