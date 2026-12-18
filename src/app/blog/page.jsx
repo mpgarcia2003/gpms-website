@@ -1067,7 +1067,57 @@ const BLOG_INDEX = [
   {"slug": "commercial-cleaning-flatlands-brooklyn", "image": "/blog/commercial-cleaning-flatlands-brooklyn.jpg", "title": "Commercial Cleaning Services in Flatlands, Brooklyn", "excerpt": "A buyer's guide to commercial cleaning in Flatlands, Brooklyn, including bus-oriented access, Kings Plaza-area facilities, floor care, compliance, and fixed pricing.", "category": "Local Guide", "date": "2026-12-17", "readTime": "9 min"},
   {"slug": "commercial-cleaning-east-flatbush-brooklyn", "image": "/blog/commercial-cleaning-east-flatbush-brooklyn.jpg", "title": "Commercial Cleaning Services in East Flatbush, Brooklyn", "excerpt": "Find a commercial cleaning partner in East Flatbush with a guide to medical, office, school, and retail scopes, neighborhood access, compliance, and quality tracking.", "category": "Local Guide", "date": "2026-12-17", "readTime": "9 min"},
   {"slug": "commercial-cleaning-coney-island-brooklyn", "image": "/blog/commercial-cleaning-coney-island-brooklyn.jpg", "title": "Commercial Cleaning Services in Coney Island, Brooklyn", "excerpt": "A commercial cleaning guide for Coney Island businesses and facilities, with seasonal entry care, visitor-driven scheduling, safety, verification, and vendor pricing.", "category": "Local Guide", "date": "2026-12-17", "readTime": "9 min"},
-];
+
+
+  {
+    "slug": "commercial-cleaning-sheepshead-bay-brooklyn",
+    "image": "/blog/commercial-cleaning-sheepshead-bay-brooklyn.jpg",
+    "title": "Commercial Cleaning Services in Sheepshead Bay, Brooklyn",
+    "excerpt": "Sheepshead Bay commercial cleaning buyer’s guide: waterfront soil, transit access, written scope, waste rules, fixed pricing, and ways to verify local janitorial service.",
+    "category": "Local Guide",
+    "date": "2026-12-18",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-gravesend-brooklyn",
+    "image": "/blog/commercial-cleaning-gravesend-brooklyn.jpg",
+    "title": "Commercial Cleaning Services in Gravesend, Brooklyn",
+    "excerpt": "A Gravesend, Brooklyn buyer’s guide to commercial cleaning scopes, Avenue U access, floor care, NYC waste rules, chemical safety, fixed pricing, and measurable service quality.",
+    "category": "Local Guide",
+    "date": "2026-12-18",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-east-village-manhattan",
+    "image": "/blog/commercial-cleaning-east-village-manhattan.jpg",
+    "title": "Commercial Cleaning Services in the East Village, Manhattan",
+    "excerpt": "Choose East Village commercial cleaning with a practical guide to storefronts, walk-up access, transit peaks, NYC waste rules, safety, inspections, and fixed-price scopes.",
+    "category": "Local Guide",
+    "date": "2026-12-18",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-greenwich-village-manhattan",
+    "image": "/blog/commercial-cleaning-greenwich-village-manhattan.jpg",
+    "title": "Commercial Cleaning Services in Greenwich Village, Manhattan",
+    "excerpt": "Compare Greenwich Village commercial cleaning vendors with a local guide to historic buildings, Washington Square access, scope design, NYC waste rules, and service proof.",
+    "category": "Local Guide",
+    "date": "2026-12-18",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-west-village-manhattan",
+    "image": "/blog/commercial-cleaning-west-village-manhattan.jpg",
+    "title": "Commercial Cleaning Services in the West Village, Manhattan",
+    "excerpt": "Find a West Village commercial cleaning partner with guidance on storefronts, narrow buildings, Bleecker and Hudson Street access, waste rules, and verified fixed-price service.",
+    "category": "Local Guide",
+    "date": "2026-12-18",
+    "readTime": "10 min"
+  }];
 
 export const metadata = {
   title: 'Blog',
