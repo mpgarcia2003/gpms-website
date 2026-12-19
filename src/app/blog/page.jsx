@@ -1117,7 +1117,12 @@ const BLOG_INDEX = [
     "category": "Local Guide",
     "date": "2026-12-18",
     "readTime": "10 min"
-  }];
+  },
+  {"slug": "commercial-cleaning-murray-hill-manhattan","image": "/blog/commercial-cleaning-murray-hill-manhattan.jpg","title": "Commercial Cleaning Services in Murray Hill, Manhattan","excerpt": "Compare commercial cleaning services in Murray Hill, Manhattan with a buyer's guide to building access, task frequencies, proof, NYC waste rules, and fixed-price scopes.","category": "Local Guide","date": "2026-12-19","readTime": "10 min"},
+  {"slug": "commercial-cleaning-nomad-manhattan","image": "/blog/commercial-cleaning-nomad-manhattan.jpg","title": "Commercial Cleaning Services in NoMad, Manhattan","excerpt": "A NoMad, Manhattan guide to commercial cleaning scopes, hotel and office access, 28th Street transit, NYC waste coordination, service verification, and fixed pricing.","category": "Local Guide","date": "2026-12-19","readTime": "10 min"},
+  {"slug": "commercial-cleaning-baychester-bronx","image": "/blog/commercial-cleaning-baychester-bronx.jpg","title": "Commercial Cleaning Services in Baychester, Bronx","excerpt": "Find commercial cleaning services in Baychester, Bronx with guidance on Eastchester Road, Bay Plaza access, task frequencies, proof, city rules, and fixed-price bids.","category": "Local Guide","date": "2026-12-19","readTime": "10 min"},
+  {"slug": "commercial-cleaning-castle-hill-bronx","image": "/blog/commercial-cleaning-castle-hill-bronx.jpg","title": "Commercial Cleaning Services in Castle Hill, Bronx","excerpt": "A buyer's guide to commercial cleaning in Castle Hill, Bronx: 6 train and Bx22 access, scope design, chemical safety, DSNY rules, proof, and fixed pricing.","category": "Local Guide","date": "2026-12-19","readTime": "10 min"},
+  {"slug": "commercial-cleaning-morrisania-bronx","image": "/blog/commercial-cleaning-morrisania-bronx.jpg","title": "Commercial Cleaning Services in Morrisania, Bronx","excerpt": "A practical Morrisania, Bronx cleaning buyer's guide covering the Hub, 149th Street transit, room-by-room scope, DSNY rules, JaniTrack proof, and fixed-price quotes.","category": "Local Guide","date": "2026-12-19","readTime": "10 min"}];
 
 export const metadata = {
   title: 'Blog',
