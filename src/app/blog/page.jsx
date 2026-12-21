@@ -1128,6 +1128,57 @@ const BLOG_INDEX = [
   {"slug": "commercial-cleaning-prospect-lefferts-gardens-brooklyn","image": "/blog/commercial-cleaning-prospect-lefferts-gardens-brooklyn.jpg","title": "Commercial Cleaning Services in Prospect Lefferts Gardens, Brooklyn","excerpt": "Find commercial cleaning in Prospect Lefferts Gardens with this Brooklyn buyer guide to corridor traffic, building-specific task frequencies, safety, proof, and quotes.","category": "Local Guide","date": "2026-12-20","readTime": "10 min"},
   {"slug": "commercial-cleaning-douglaston-queens","image": "/blog/commercial-cleaning-douglaston-queens.jpg","title": "Commercial Cleaning Services in Douglaston, Queens","excerpt": "A Douglaston, Queens guide to commercial cleaning: scope professional offices, retail, and shared spaces, plan for local access, verify service, and compare fixed-price bids.","category": "Local Guide","date": "2026-12-20","readTime": "10 min"},
   {"slug": "commercial-cleaning-woodhaven-queens","image": "/blog/commercial-cleaning-woodhaven-queens.jpg","title": "Commercial Cleaning Services in Woodhaven, Queens","excerpt": "Compare Woodhaven, Queens commercial cleaning vendors with a local guide to Jamaica Avenue traffic, J-train access, service frequencies, safety, verification, and quotes.","category": "Local Guide","date": "2026-12-20","readTime": "10 min"}
+,
+
+  {
+    "slug": "commercial-cleaning-jamaica-estates-queens",
+    "image": "/blog/commercial-cleaning-jamaica-estates-queens.jpg",
+    "title": "Commercial Cleaning Services in Jamaica Estates, Queens",
+    "excerpt": "A practical guide to commercial cleaning in Jamaica Estates, Queens, with building-specific scopes, schedules, safety controls, verification, and local vendor questions.",
+    "category": "Local Guide",
+    "date": "2026-12-21",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-new-dorp-staten-island",
+    "image": "/blog/commercial-cleaning-new-dorp-staten-island.jpg",
+    "title": "Commercial Cleaning Services in New Dorp, Staten Island",
+    "excerpt": "Compare commercial cleaning in New Dorp, Staten Island, with a scope built for local offices, storefronts, shared buildings, high-traffic routes, and vendor checks.",
+    "category": "Local Guide",
+    "date": "2026-12-21",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-larchmont-ny",
+    "image": "/blog/commercial-cleaning-larchmont-ny.jpg",
+    "title": "Commercial Cleaning Services in Larchmont, NY",
+    "excerpt": "A local guide to commercial cleaning in Larchmont, NY, covering downtown offices, shared properties, Metro-North access, task schedules, and verified service.",
+    "category": "Local Guide",
+    "date": "2026-12-21",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-ossining-ny",
+    "image": "/blog/commercial-cleaning-ossining-ny.jpg",
+    "title": "Commercial Cleaning Services in Ossining, NY",
+    "excerpt": "Plan commercial cleaning in Ossining, NY, with an actionable scope for downtown offices, waterfront properties, historic buildings, and multi-tenant sites.",
+    "category": "Local Guide",
+    "date": "2026-12-21",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-millburn-nj",
+    "image": "/blog/commercial-cleaning-millburn-nj.jpg",
+    "title": "Commercial Cleaning Services in Millburn, NJ",
+    "excerpt": "A buyer’s guide to commercial cleaning in Millburn, NJ, with scope and scheduling advice for downtown offices, retail, professional suites, and shared properties.",
+    "category": "Local Guide",
+    "date": "2026-12-21",
+    "readTime": "10 min"
+  }
 ];
 
 export const metadata = {
