@@ -1178,6 +1178,56 @@ const BLOG_INDEX = [
     "category": "Local Guide",
     "date": "2026-12-21",
     "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-shelton-ct",
+    "image": "/blog/commercial-cleaning-shelton-ct.jpg",
+    "title": "Commercial Cleaning Services in Shelton, CT",
+    "excerpt": "Compare commercial cleaning services in Shelton, CT with a practical guide to office scope, Bridgeport Avenue logistics, OSHA safety, proof of service, and fixed pricing.",
+    "category": "Local Guide",
+    "date": "2026-12-22",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-lancaster-pa",
+    "image": "/blog/commercial-cleaning-lancaster-pa.jpg",
+    "title": "Commercial Cleaning Services in Lancaster, PA",
+    "excerpt": "Find commercial cleaning services in Lancaster, PA with a buyer's guide to office scope, downtown access, neighborhood facilities, chemical safety, and verifiable quality.",
+    "category": "Local Guide",
+    "date": "2026-12-22",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-clearwater-fl",
+    "image": "/blog/commercial-cleaning-clearwater-fl.jpg",
+    "title": "Commercial Cleaning Services in Clearwater, FL",
+    "excerpt": "Choose commercial cleaning services in Clearwater, FL with a local guide to downtown offices, coastal entry care, PSTA access, chemical safety, and service verification.",
+    "category": "Local Guide",
+    "date": "2026-12-22",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-sarasota-fl",
+    "image": "/blog/commercial-cleaning-sarasota-fl.jpg",
+    "title": "Commercial Cleaning Services in Sarasota, FL",
+    "excerpt": "Evaluate commercial cleaning services in Sarasota, FL with guidance on downtown offices, north and south business districts, seasonal traffic, compliance, and proof of work.",
+    "category": "Local Guide",
+    "date": "2026-12-22",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-lakeland-fl",
+    "image": "/blog/commercial-cleaning-lakeland-fl.jpg",
+    "title": "Commercial Cleaning Services in Lakeland, FL",
+    "excerpt": "Compare commercial cleaning services in Lakeland, FL with a practical guide to downtown offices, local transit, storm-season floor care, OSHA safety, and quality records.",
+    "category": "Local Guide",
+    "date": "2026-12-22",
+    "readTime": "10 min"
   }
 ];
 
