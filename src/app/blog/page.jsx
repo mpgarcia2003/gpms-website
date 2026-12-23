@@ -1229,6 +1229,57 @@ const BLOG_INDEX = [
     "date": "2026-12-22",
     "readTime": "10 min"
   }
+,
+
+  {
+    "slug": "commercial-cleaning-throgs-neck-bronx",
+    "image": "/blog/commercial-cleaning-throgs-neck-bronx.jpg",
+    "title": "Commercial Cleaning Services in Throgs Neck, Bronx",
+    "excerpt": "Compare commercial cleaning services in Throgs Neck with a local scope, clear frequencies, fixed-price quote, JaniTrack verification, and a practical walkthrough checklist.",
+    "category": "Local Guide",
+    "date": "2026-12-23",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-parkchester-bronx",
+    "image": "/blog/commercial-cleaning-parkchester-bronx.jpg",
+    "title": "Commercial Cleaning Services in Parkchester, Bronx",
+    "excerpt": "Compare commercial cleaning services in Parkchester with a local scope, clear frequencies, fixed-price quote, JaniTrack verification, and a practical walkthrough checklist.",
+    "category": "Local Guide",
+    "date": "2026-12-23",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-west-farms-bronx",
+    "image": "/blog/commercial-cleaning-west-farms-bronx.jpg",
+    "title": "Commercial Cleaning Services in West Farms, Bronx",
+    "excerpt": "Compare commercial cleaning services in West Farms, Bronx with a local scope, clear frequencies, fixed-price quote, JaniTrack verification, and practical walkthrough checklist.",
+    "category": "Local Guide",
+    "date": "2026-12-23",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-wayne-nj",
+    "image": "/blog/commercial-cleaning-wayne-nj.jpg",
+    "title": "Commercial Cleaning Services in Wayne, NJ",
+    "excerpt": "Compare commercial cleaning services in Wayne with a local scope, clear frequencies, fixed-price quote, JaniTrack verification, and a practical walkthrough checklist.",
+    "category": "Local Guide",
+    "date": "2026-12-23",
+    "readTime": "10 min"
+  },
+
+  {
+    "slug": "commercial-cleaning-wallingford-ct",
+    "image": "/blog/commercial-cleaning-wallingford-ct.jpg",
+    "title": "Commercial Cleaning Services in Wallingford, CT",
+    "excerpt": "Compare commercial cleaning services in Wallingford with a local scope, clear frequencies, fixed-price quote, JaniTrack verification, and a practical walkthrough checklist.",
+    "category": "Local Guide",
+    "date": "2026-12-23",
+    "readTime": "10 min"
+  }
 ];
 
 export const metadata = {
