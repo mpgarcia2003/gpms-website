@@ -1280,6 +1280,12 @@ const BLOG_INDEX = [
     "date": "2026-12-23",
     "readTime": "10 min"
   }
+,
+  {"slug": "commercial-cleaning-morris-heights-bronx", "image": "/blog/commercial-cleaning-morris-heights-bronx.jpg", "title": "Commercial Cleaning Services in Morris Heights, Bronx", "excerpt": "Compare commercial cleaning in Morris Heights, Bronx with a practical scope, fixed-price walkthrough, OSHA-aware chemical controls, and GPS-tagged service proof.", "category": "Local Guide", "date": "2026-12-24", "readTime": "9 min"},
+  {"slug": "commercial-cleaning-wakefield-bronx", "image": "/blog/commercial-cleaning-wakefield-bronx.jpg", "title": "Commercial Cleaning Services in Wakefield, Bronx", "excerpt": "Find a commercial cleaning partner in Wakefield, Bronx with clear service schedules, local access planning, Green Seal products, and verifiable quality checks.", "category": "Local Guide", "date": "2026-12-24", "readTime": "9 min"},
+  {"slug": "commercial-cleaning-williamsbridge-bronx", "image": "/blog/commercial-cleaning-williamsbridge-bronx.jpg", "title": "Commercial Cleaning Services in Williamsbridge, Bronx", "excerpt": "Williamsbridge businesses can compare janitorial services by room-level scope, high-traffic schedules, OSHA chemical safety, and documented cleaning performance.", "category": "Local Guide", "date": "2026-12-24", "readTime": "9 min"},
+  {"slug": "commercial-cleaning-belmont-bronx", "image": "/blog/commercial-cleaning-belmont-bronx.jpg", "title": "Commercial Cleaning Services in Belmont, Bronx", "excerpt": "Choose commercial cleaning in Belmont, Bronx with a clearly priced scope for offices, clinics, and storefronts, plus safe products and auditable service proof.", "category": "Local Guide", "date": "2026-12-24", "readTime": "9 min"},
+  {"slug": "commercial-cleaning-pelham-parkway-bronx", "image": "/blog/commercial-cleaning-pelham-parkway-bronx.jpg", "title": "Commercial Cleaning Services in Pelham Parkway, Bronx", "excerpt": "Compare Pelham Parkway commercial cleaning vendors by healthcare-aware scope, local access, green-product controls, predictable pricing, and task-level verification.", "category": "Local Guide", "date": "2026-12-24", "readTime": "9 min"}
 ];
 
 export const metadata = {
