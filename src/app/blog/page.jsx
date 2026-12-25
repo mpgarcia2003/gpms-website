@@ -1286,7 +1286,17 @@ const BLOG_INDEX = [
   {"slug": "commercial-cleaning-williamsbridge-bronx", "image": "/blog/commercial-cleaning-williamsbridge-bronx.jpg", "title": "Commercial Cleaning Services in Williamsbridge, Bronx", "excerpt": "Williamsbridge businesses can compare janitorial services by room-level scope, high-traffic schedules, OSHA chemical safety, and documented cleaning performance.", "category": "Local Guide", "date": "2026-12-24", "readTime": "9 min"},
   {"slug": "commercial-cleaning-belmont-bronx", "image": "/blog/commercial-cleaning-belmont-bronx.jpg", "title": "Commercial Cleaning Services in Belmont, Bronx", "excerpt": "Choose commercial cleaning in Belmont, Bronx with a clearly priced scope for offices, clinics, and storefronts, plus safe products and auditable service proof.", "category": "Local Guide", "date": "2026-12-24", "readTime": "9 min"},
   {"slug": "commercial-cleaning-pelham-parkway-bronx", "image": "/blog/commercial-cleaning-pelham-parkway-bronx.jpg", "title": "Commercial Cleaning Services in Pelham Parkway, Bronx", "excerpt": "Compare Pelham Parkway commercial cleaning vendors by healthcare-aware scope, local access, green-product controls, predictable pricing, and task-level verification.", "category": "Local Guide", "date": "2026-12-24", "readTime": "9 min"}
-];
+,
+
+  {"slug": "commercial-cleaning-edenwald-bronx", "image": "/blog/commercial-cleaning-edenwald-bronx.jpg", "title": "Commercial Cleaning Services in Edenwald, Bronx", "excerpt": "Commercial cleaning in Edenwald, Bronx: compare local scopes, service schedules, fixed-price proposals, and JaniTrack proof from an MBE/MWBE-certified contractor.", "category": "Local Guide", "date": "2026-12-25", "readTime": "10 min"},
+
+  {"slug": "commercial-cleaning-van-nest-bronx", "image": "/blog/commercial-cleaning-van-nest-bronx.jpg", "title": "Commercial Cleaning Services in Van Nest, Bronx", "excerpt": "Commercial cleaning in Van Nest, Bronx: compare local scopes, service schedules, fixed-price proposals, and JaniTrack proof from an MBE/MWBE-certified contractor.", "category": "Local Guide", "date": "2026-12-25", "readTime": "10 min"},
+
+  {"slug": "commercial-cleaning-woodlawn-heights-bronx", "image": "/blog/commercial-cleaning-woodlawn-heights-bronx.jpg", "title": "Commercial Cleaning Services in Woodlawn Heights, Bronx", "excerpt": "Commercial cleaning in Woodlawn Heights, Bronx: compare local scopes, service schedules, fixed-price proposals, and JaniTrack proof from an MBE/MWBE-certified contractor.", "category": "Local Guide", "date": "2026-12-25", "readTime": "10 min"},
+
+  {"slug": "commercial-cleaning-westchester-square-bronx", "image": "/blog/commercial-cleaning-westchester-square-bronx.jpg", "title": "Commercial Cleaning Services in Westchester Square, Bronx", "excerpt": "Commercial cleaning in Westchester Square, Bronx: compare local scopes, service schedules, fixed-price proposals, and JaniTrack proof from an MBE/MWBE-certified contractor.", "category": "Local Guide", "date": "2026-12-25", "readTime": "10 min"},
+
+  {"slug": "commercial-cleaning-allerton-bronx", "image": "/blog/commercial-cleaning-allerton-bronx.jpg", "title": "Commercial Cleaning Services in Allerton, Bronx", "excerpt": "Commercial cleaning in Allerton, Bronx: compare local scopes, service schedules, fixed-price proposals, and JaniTrack proof from an MBE/MWBE-certified contractor.", "category": "Local Guide", "date": "2026-12-25", "readTime": "10 min"}];
 
 export const metadata = {
   title: 'Blog',
