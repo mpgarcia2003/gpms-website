@@ -1317,6 +1317,15 @@ const BLOG_INDEX = [
       {"slug": "commercial-cleaning-stapleton-staten-island", "image": "/blog/commercial-cleaning-stapleton-staten-island.jpg", "title": "Commercial Cleaning Services in Stapleton, Staten Island", "excerpt": "Plan commercial cleaning in Stapleton, Staten Island, with a local access checklist, building-specific task frequencies, worker safeguards, and verifiable service records.", "category": "Local Guide", "date": "2026-12-28", "readTime": "9 min"},
 
       {"slug": "commercial-cleaning-tompkinsville-staten-island", "image": "/blog/commercial-cleaning-tompkinsville-staten-island.jpg", "title": "Commercial Cleaning Services in Tompkinsville, Staten Island", "excerpt": "Choose commercial cleaning in Tompkinsville, Staten Island, with a facility-specific scope, local transit coordination, documented inspections, and predictable pricing.", "category": "Local Guide", "date": "2026-12-28", "readTime": "9 min"}
+,
+
+{"slug": "commercial-cleaning-albany-ny", "image": "/blog/commercial-cleaning-albany-ny.jpg", "title": "Commercial Cleaning Services in Albany, NY", "excerpt": "Compare Albany commercial cleaning with a local guide to downtown offices, entryway care, recycling rules, measurable inspections, and fixed-price vendor selection.", "category": "Local Guide", "date": "2026-12-29", "readTime": "9 min"},
+
+{"slug": "commercial-cleaning-buffalo-ny", "image": "/blog/commercial-cleaning-buffalo-ny.jpg", "title": "Commercial Cleaning Services in Buffalo, NY", "excerpt": "A Buffalo commercial cleaning buyer guide covering downtown and medical corridors, winter floor protection, source-separated recycling, service verification, and fixed pricing.", "category": "Local Guide", "date": "2026-12-29", "readTime": "9 min"},
+
+{"slug": "commercial-cleaning-long-beach-ny", "image": "/blog/commercial-cleaning-long-beach-ny.jpg", "title": "Commercial Cleaning Services in Long Beach, NY", "excerpt": "A Long Beach, NY commercial cleaning guide for Park Avenue, Broadway, the LIRR station area, coastal entry soil, city recycling schedules, and service verification.", "category": "Local Guide", "date": "2026-12-29", "readTime": "9 min"},
+
+{"slug": "commercial-cleaning-syracuse-ny", "image": "/blog/commercial-cleaning-syracuse-ny.jpg", "title": "Commercial Cleaning Services in Syracuse, NY", "excerpt": "Choose Syracuse commercial cleaning with guidance on Downtown, Armory Square, University Hill, Centro access, Onondaga County recycling, and verified service.", "category": "Local Guide", "date": "2026-12-29", "readTime": "9 min"}
 ];
 
 export const metadata = {
