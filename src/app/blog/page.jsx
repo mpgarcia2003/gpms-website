@@ -1326,6 +1326,17 @@ const BLOG_INDEX = [
 {"slug": "commercial-cleaning-long-beach-ny", "image": "/blog/commercial-cleaning-long-beach-ny.jpg", "title": "Commercial Cleaning Services in Long Beach, NY", "excerpt": "A Long Beach, NY commercial cleaning guide for Park Avenue, Broadway, the LIRR station area, coastal entry soil, city recycling schedules, and service verification.", "category": "Local Guide", "date": "2026-12-29", "readTime": "9 min"},
 
 {"slug": "commercial-cleaning-syracuse-ny", "image": "/blog/commercial-cleaning-syracuse-ny.jpg", "title": "Commercial Cleaning Services in Syracuse, NY", "excerpt": "Choose Syracuse commercial cleaning with guidance on Downtown, Armory Square, University Hill, Centro access, Onondaga County recycling, and verified service.", "category": "Local Guide", "date": "2026-12-29", "readTime": "9 min"}
+,
+
+{"slug": "commercial-cleaning-camden-nj", "image": "/blog/commercial-cleaning-camden-nj.jpg", "title": "Commercial Cleaning Services in Camden, NJ", "excerpt": "A buyer's guide for Camden offices, schools, clinics, and waterfront properties covering scope, staffing, safety, service verification, and clear fixed pricing.", "category": "Local Guide", "date": "2026-12-30", "readTime": "10 min"},
+
+{"slug": "commercial-cleaning-east-orange-nj", "image": "/blog/commercial-cleaning-east-orange-nj.jpg", "title": "Commercial Cleaning Services in East Orange, NJ", "excerpt": "Find commercial cleaning services in East Orange, NJ with a practical checklist for offices, schools, clinics, commuter corridors, safety, and fixed-price proposals.", "category": "Local Guide", "date": "2026-12-30", "readTime": "10 min"},
+
+{"slug": "commercial-cleaning-paterson-nj", "image": "/blog/commercial-cleaning-paterson-nj.jpg", "title": "Commercial Cleaning Services in Paterson, NJ", "excerpt": "Compare commercial cleaning services in Paterson, NJ with a facility-level checklist for offices, schools, healthcare, mill buildings, public spaces, and transparent bids.", "category": "Local Guide", "date": "2026-12-30", "readTime": "10 min"},
+
+{"slug": "commercial-cleaning-toms-river-nj", "image": "/blog/commercial-cleaning-toms-river-nj.jpg", "title": "Commercial Cleaning Services in Toms River, NJ", "excerpt": "Choose commercial cleaning services in Toms River, NJ with a clear plan for offices, healthcare, public buildings, coastal soil, staffing, and quote comparison.", "category": "Local Guide", "date": "2026-12-30", "readTime": "10 min"},
+
+{"slug": "commercial-cleaning-norristown-pa", "image": "/blog/commercial-cleaning-norristown-pa.jpg", "title": "Commercial Cleaning Services in Norristown, PA", "excerpt": "Compare commercial cleaning services in Norristown, PA for offices, public buildings, schools, and clinics with a practical checklist for scopes, safety, and pricing.", "category": "Local Guide", "date": "2026-12-30", "readTime": "10 min"}
 ];
 
 export const metadata = {
