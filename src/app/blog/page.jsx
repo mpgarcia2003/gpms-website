@@ -1337,7 +1337,17 @@ const BLOG_INDEX = [
 {"slug": "commercial-cleaning-toms-river-nj", "image": "/blog/commercial-cleaning-toms-river-nj.jpg", "title": "Commercial Cleaning Services in Toms River, NJ", "excerpt": "Choose commercial cleaning services in Toms River, NJ with a clear plan for offices, healthcare, public buildings, coastal soil, staffing, and quote comparison.", "category": "Local Guide", "date": "2026-12-30", "readTime": "10 min"},
 
 {"slug": "commercial-cleaning-norristown-pa", "image": "/blog/commercial-cleaning-norristown-pa.jpg", "title": "Commercial Cleaning Services in Norristown, PA", "excerpt": "Compare commercial cleaning services in Norristown, PA for offices, public buildings, schools, and clinics with a practical checklist for scopes, safety, and pricing.", "category": "Local Guide", "date": "2026-12-30", "readTime": "10 min"}
-];
+,
+
+  {"slug": "commercial-cleaning-manchester-ct", "image": "/blog/commercial-cleaning-manchester-ct.jpg", "title": "Commercial Cleaning Services in Manchester, CT", "excerpt": "Compare commercial cleaning services in Manchester, CT with a practical guide to local offices, retail, healthcare, staffing, compliance, and verifiable service quality.", "category": "Local Guide", "date": "2026-12-31", "readTime": "10 min"},
+
+  {"slug": "commercial-cleaning-milford-ct", "image": "/blog/commercial-cleaning-milford-ct.jpg", "title": "Commercial Cleaning Services in Milford, CT", "excerpt": "Find the right commercial cleaning services in Milford, CT with a buyer’s guide to downtown offices, shoreline traffic, healthcare, fixed-price scopes, and proof.", "category": "Local Guide", "date": "2026-12-31", "readTime": "10 min"},
+
+  {"slug": "commercial-cleaning-new-london-ct", "image": "/blog/commercial-cleaning-new-london-ct.jpg", "title": "Commercial Cleaning Services in New London, CT", "excerpt": "Compare commercial cleaning services in New London, CT with guidance for waterfront offices, public facilities, transit-area traffic, staffing, safety, and service proof.", "category": "Local Guide", "date": "2026-12-31", "readTime": "10 min"},
+
+  {"slug": "commercial-cleaning-waterbury-ct", "image": "/blog/commercial-cleaning-waterbury-ct.jpg", "title": "Commercial Cleaning Services in Waterbury, CT", "excerpt": "Choose commercial cleaning services in Waterbury, CT with a practical guide to downtown offices, healthcare, education, floor care, compliance, and inspection records.", "category": "Local Guide", "date": "2026-12-31", "readTime": "10 min"},
+
+  {"slug": "commercial-cleaning-west-hartford-ct", "image": "/blog/commercial-cleaning-west-hartford-ct.jpg", "title": "Commercial Cleaning Services in West Hartford, CT", "excerpt": "Evaluate commercial cleaning services in West Hartford, CT with a guide to West Hartford Center, Blue Back Square, medical offices, proposal scope, and proof.", "category": "Local Guide", "date": "2026-12-31", "readTime": "10 min"}];
 
 export const metadata = {
   title: 'Blog',
